@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=HDMI Recorder
+Comment=Run record.php to capture HDMI input
+Exec=/home/gomers/bin/hdmi-recorder/run.sh
+Path=/home/gomers/bin/hdmi-recorder
+Terminal=true
+Categories=Utility;
+Icon=media-record
